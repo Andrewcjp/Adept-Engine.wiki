@@ -1,7 +1,7 @@
 
 | Feature/API |	D3D12	| Vulkan |OpenGL	|
 |-------------|---------|-------|------|
-State|	Active|	Planned|	Deprecated|	Deprecated|
+Status|	Active|	Planned|	Deprecated|	Deprecated|
 Basic Rendering|	Complete|	Planned|	Complete|	
 Forward Rendering|	Complete||		Complete|	
 Directional Shadow|	Complete||		Not functional 	|
